@@ -1,37 +1,40 @@
-main {
-    display: grid;
-    grid-template-columns: 1fr 1fr; 
-    gap: 15px;                      
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 158px;
+    box-sizing: border-box;
 }
 
-main img {
-    width: 100%;
+/* 1 imagen por fila (la última) */
+.oneimgcomposition {
+    width: 98%;
     height: auto;
-    display: block;
-    object-fit: cover;
 }
 
-main img:nth-child(1) { 
-    order: 1; 
+/* 2 imágenes por fila (los pares) */
+.twoimgcomposition {
+    width: 48.8%; /* Dos de 48.8% + el gap de 5px igualan el 98% de la foto sola de abajo */
+    height: auto;
 }
 
-main img:nth-child(5) { 
-    order: 2; 
+.text{
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    margin-bottom: 1rem;
 }
-main img:nth-child(4) { 
-    order: 3; 
-}
-main img:nth-child(3) { 
-    order: 4; 
-}
-main img:nth-child(2) { 
-    order: 5;
-    grid-column: 1 / span 2; /* Ocupa las dos columnas */
-}
-main img:nth-child(6) { 
-    order: 6;
-    grid-column: 1 / span 2;
+
+@media screen and (max-width: 768px) {
+    .flex-container {
+        padding: 0 10px;
+        gap: 3px;
+    }
+
+    .text {
+        padding: 0 15px;
+    }
 }

@@ -7,6 +7,14 @@ main {
     padding: 20px;
 }
 
+.text{
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    margin-bottom: 1rem;
+}
+
 main img {
     width: 100%;
     height: auto;

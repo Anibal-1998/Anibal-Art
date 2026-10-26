@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1, minimum-scale=1">
-    <link rel="icon" type="image/svg+xml" href="../public/img/web-ico-logo.png" />
+    <link rel="icon" type="image/jpeg" href="../public/img/web-ico-logo.jpg" />
 
     <link rel="stylesheet" href="../css/navbar.css">
     <link rel="stylesheet" href="../css/footer.css">
+      <link rel="stylesheet" href="../css/modal.css">
     <link rel="stylesheet" href="../css/standalone_works.css">
     <link rel="stylesheet" href="../css/index.css">
     <title>ANIBAL RODRIGUEZ I CANELA</title>
@@ -18,8 +19,7 @@
             <li class='nav-brand-short'><a href="../index.html">ANIBAL</a></li>
 
           <li><a href="../index.html">PROJECTS</a></li>
-          <li><a href="https://anibal.bigcartel.com/" target="_blank">SHOP</a></li>
-          <li><a href="./pages/CADBG.html">CADBG</a></li>
+          <li><a href="./CADBG.html">CADBG</a></li>
           <li><a href="./about.html">ABOUT</a></li>
       </ul>
     </nav>
@@ -30,6 +30,13 @@
         <img src="../public/img/northdeco/4_banner_web.jpg" alt="banner northdeco">
         <img src="../public/img/northdeco/5_banner_web_mockup.gif" alt="banner northdeco mockup">
     </main>
+      <!-- Modal para pasar de imagen -->
+      <div class="modal" id="modal">
+        <span class="close" id="close">&times;</span>
+        <span class="prev" id="prev">&#10094;</span>
+        <img id="modalImage" src="" alt="Imagen Modal">
+        <span class="next" id="next">&#10095;</span>
+      </div>
     <footer class='footer'>
         <div class="footer-left">
           <p>&copy;1998 - Present </p>
@@ -50,6 +57,7 @@
     </footer>    
     <script src="../js/dontwastetime.js"></script>
     <script src="../js/navbar.js"></script>
+  <script src="../js/carousel.js"></script>
 
 
 </body>

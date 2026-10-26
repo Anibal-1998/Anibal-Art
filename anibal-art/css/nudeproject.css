@@ -1,27 +1,46 @@
 main{
     margin-top: 2rem;
 }
+
 .flex-container{
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: 5px;
+    padding: 0 30px;
 }
 
-.twoimgcomposition{
-    width: 40%;
+.text{
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 13rem;
+    margin-right: 13rem;
+    margin-bottom: 1rem;
+}
+
+.twoimgcomposition {
+    width: 44%;
     height: auto;
 }
 
-.fourimgcomposition{
-    width: 20%;
+.threeimgcomposition {
+    width: 29.3%;
+    height: auto;
+}
+
+.fourimgcomposition {
+    width: 22%;
     height: auto;
 }
 
 @media screen and (max-width: 480px){
     main{
         margin-top: 0;
+    }
+    .text {
+        margin-left: 1rem;
+        margin-right: 1rem;
     }
     .flex-container{
         gap: 2px;
@@ -32,4 +51,4 @@ main{
     .fourimgcomposition{
         width: 24%;
     }
-}
+}	

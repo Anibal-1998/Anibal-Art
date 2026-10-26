@@ -1,80 +1,53 @@
-.landing-container{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-.img img {
-    width: 100%;    
-    height: auto;
-    display: block;
-    object-fit: cover;
-}
-.img1 { 
-    grid-column: 1 / span 3; 
-}   
-.img2 { 
-    grid-column: 1 / span 1; grid-row: 2 / span 1; 
-}
-.img3 { 
-    grid-column: 2 / span 1; grid-row: 2 / span 1; 
-}
-.img4 { 
-    grid-column: 3 / span 1; grid-row: 2 / span 1; 
-}
-.img5 { 
-    grid-column: 1 / span 3; grid-row: 3 / span 1; 
-}   
-.img6_7 { 
-    grid-column: 1 / span 3; grid-row: 4 / span 1; 
-} 
-.img8 { 
-    grid-column: 1 / span 3; grid-row: 5 / span 1; 
-}   
-.img9_10 { 
-    grid-column: 1 / span 3; grid-row: 6 / span 1; 
-} 
-.img11 { 
-    grid-column: 1 / span 1; grid-row: 7 / span 1; 
-}
-.img12 { 
-    grid-column: 2 / span 1; grid-row: 7 / span 1; 
-}
-.img13 {
-    grid-column: 3 / span 1; grid-row: 7 / span 1; 
-}
-
-.modal {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: none;
-    justify-content: center;
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    background-color: rgba(0, 0, 0, 0.8);
-    z-index: 1000;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 158px;
+    box-sizing: border-box;
 }
 
-.modal img {
-    max-width: 80%;
-    max-height: 80%;
-    border-radius: 10px;
+/* 1 imagen por fila */
+.oneimgcomposition {
+    width: 98%;
+    height: auto;
 }
 
-.modal .close,
-.modal .prev,
-.modal .next {
-    position: absolute;
-    color: white;
-    font-size: 2rem;
-    cursor: pointer;
-    user-select: none;
-    z-index: 1001;
+/* 2 imágenes por fila */
+.twoimgcomposition {
+    width: 48%;
+    height: auto;
 }
 
-.modal .close { top: 10px; right: 20px; }
-.modal .prev { left: 20px; top: 50%; transform: translateY(-50%); }
-.modal .next { right: 20px; top: 50%; transform: translateY(-50%); }
+/* 3 imágenes por fila */
+.threeimgcomposition {
+    width: 31.5%;
+    height: auto;
+}
+
+/* 4 imágenes por fila */
+.fourimgcomposition {
+    width: 23.5%;
+    height: auto;
+}
+
+.text {
+    text-align: center;
+    margin: 1rem auto;
+    padding: 0 30px;
+    max-width: 900px;
+}
+
+/* En móvil solo reducimos el padding lateral para aprovechar más la pantalla, 
+   manteniendo exactamente la misma distribución de imágenes que en PC */
+@media screen and (max-width: 768px) {
+    .flex-container {
+        padding: 0 10px;
+        gap: 3px;
+    }
+
+    .text {
+        padding: 0 15px;
+    }
+}

@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/svg+xml" href="../public/img/web-ico-logo.png" />
+    <link rel="icon" type="image/jpeg" href="../public/img/web-ico-logo.jpg" />
     <link rel="stylesheet" href="../css/navbar.css">
     <link rel="stylesheet" href="../css/footer.css">
+      <link rel="stylesheet" href="../css/modal.css">
     <link rel="stylesheet" href="../css/index.css">
     <link rel="stylesheet" href="../css/fakegods.css">
     <title>Fake Gods</title>
@@ -17,11 +18,17 @@
             <li class='nav-brand-short'><a href="../index.html">ANIBAL</a></li>
 
             <li><a href="../index.html">PROJECTS</a></li>
-            <li><a href="https://anibal.bigcartel.com/" target="_blank">SHOP</a></li>
-            <li><a href="./pages/CADBG.html">CADBG</a></li>
-            <li><a href="./pages/about.html">ABOUT</a></li>
+            <li><a href="./CADBG.html">CADBG</a></li>
+            <li><a href="./about.html">ABOUT</a></li>
         </ul>
     </nav>
+
+    <p class="text">
+      Barcelona-based and digitally native, Fake Gods is a streetwear brand shaped by youth culture and constant reinvention. Its bold graphic language combines retro sportswear, football culture and racing references across clothing, accessories and retail spaces.
+    </p>
+    <p class="text">
+      My work initially focused on fashion graphic design, accessories, labeling and packaging. It later expanded to include the design and development of graphic elements for shops and pop-up spaces, and visual content for social media, paid media, web and newsletters.
+    </p>
     <main class="flex-container">
       <img src="../public/img/fakegods/resized/124.jpg" alt="img124" class="twoimgcomposition">
       <img src="../public/img/fakegods/resized/123.jpg" alt="img123" class="twoimgcomposition">
@@ -154,7 +161,7 @@
       <img src="../public/img/fakegods/resized/26.jpg" alt="img26" class="twoimgcomposition">
       <img src="../public/img/fakegods/resized/25.jpg" alt="img25_jpg" class="twoimgcomposition">
       
-      <img src="../public/img/fakegods/resized/25.png" alt="img25" class="twoimgcomposition">
+      <img src="../public/img/fakegods/resized/255.png" alt="img25" class="twoimgcomposition">
       <img src="../public/img/fakegods/resized/24.png" alt="img24" class="twoimgcomposition">
 
       <img src="../public/img/fakegods/resized/22.png" alt="img22" class="fourimgcomposition">
@@ -184,6 +191,13 @@
       <img src="../public/img/fakegods/resized/1.png" alt="img1" id="img1" class="fourimgcomposition">
 
     </main>
+      <!-- Modal para pasar de imagen -->
+      <div class="modal" id="modal">
+        <span class="close" id="close">&times;</span>
+        <span class="prev" id="prev">&#10094;</span>
+        <img id="modalImage" src="" alt="Imagen Modal">
+        <span class="next" id="next">&#10095;</span>
+      </div>
     <footer class='footer'>
         <div class="footer-left">
           <p>&copy;1998 - Present </p>
@@ -204,6 +218,7 @@
     </footer>    
     <script src="../js/dontwastetime.js"></script>
     <script src="../js/navbar.js"></script>
+  <script src="../js/carousel.js"></script>
 
 </body>
 </html>

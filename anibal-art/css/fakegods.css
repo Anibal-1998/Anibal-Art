@@ -9,6 +9,13 @@ main{
     justify-content: center;
     gap: 5px;
 }
+.text{
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    margin-bottom: 1rem;
+}
 
 .twoimgcomposition{
     width: 44%;
@@ -36,5 +43,11 @@ main{
     }
     .fourimgcomposition{
         width: 24%;
+    }
+}
+
+@media screen and (min-width: 769px){
+    .flex-container{
+        padding: 0 30px;
     }
 }

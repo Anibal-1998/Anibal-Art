@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1, minimum-scale=1">
-    <link rel="icon" type="image/svg+xml" href="/public/img/web-ico-logo.png" />
+    <link rel="icon" type="image/jpeg" href="../public/img/web-ico-logo.jpg" />
     <link rel="stylesheet" href="../css/navbar.css">
     <link rel="stylesheet" href="../css/footer.css">
+      <link rel="stylesheet" href="../css/modal.css">
     <link rel="stylesheet" href="../css/standalone_works.css">
     <link rel="stylesheet" href="../css/index.css">
     <title>ANIBAL RODRIGUEZ I CANELA</title>
@@ -18,11 +19,15 @@
             <li class='nav-brand-short'><a href="../index.html">ANIBAL</a></li>
 
           <li><a href="../index.html">PROJECTS</a></li>
-          <li><a href="https://anibal.bigcartel.com/" target="_blank">SHOP</a></li>
-          <li><a href="./pages/CADBG.html">CADBG</a></li>
+          <li><a href="./CADBG.html">CADBG</a></li>
           <li><a href="./about.html">ABOUT</a></li>
       </ul>
     </nav>
+    <p class="text">
+      Tríptico is a film project whose visual communication developed alongside its production. The material created during this process offered a first look at the film before its release.
+    </p>
+    <p class="text">
+      I designed communication pieces during the making of the film and later photographed behind-the-scenes moments on set. Together, these materials documented its creation and formed part of the project’s public presentation.    </p>
     <main>
         <img src="../public/img/triptico/1_header.jpg" alt="header triptico">
         <img src="../public/img/triptico/2_info.jpg" alt="info triptico">
@@ -33,6 +38,13 @@
         <img src="../public/img/triptico/7_gif.gif" alt="gif triptico">
         <img src="../public/img/triptico/8_landing.jpg" alt="landing triptico">
     </main>
+      <!-- Modal para pasar de imagen -->
+      <div class="modal" id="modal">
+        <span class="close" id="close">&times;</span>
+        <span class="prev" id="prev">&#10094;</span>
+        <img id="modalImage" src="" alt="Imagen Modal">
+        <span class="next" id="next">&#10095;</span>
+      </div>
     <footer class='footer'>
         <div class="footer-left">
           <p>&copy;1998 - Present </p>
@@ -53,6 +65,7 @@
     </footer>
     <script src="../js/dontwastetime.js"></script>
     <script src="../js/navbar.js"></script>
+  <script src="../js/carousel.js"></script>
 
 </body>
 </html>

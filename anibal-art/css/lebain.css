@@ -1,130 +1,67 @@
-
 .grid-container {
     display: flex;
     flex-wrap: wrap;
     overflow: hidden;
 }
+
 .grid-item {
     width: 40%;
     height: auto;
     margin: 0 auto;
     margin-bottom: 5px;
 }
-.solo-photo{
+.text{
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    margin-bottom: 1rem;
+}
+.solo-photo {
     width: 80%;
     height: auto;
     margin: 0 auto;
     margin-bottom: 5px;
 }
-#img3{
-    width: 39%;
-    margin: 0% 0% 0% 10%;
-    margin-bottom: 5px;
+
+#img3, #img5, #img8, #img10, #img12, #img14 {
+    width: calc(40% - 2.5px);
+    margin: 0 0 5px 10%;
+    object-fit: cover;
 }
-#img4{
-    width: 39%;
-    margin: 0% 0% 0% 2%;
-    margin-bottom: 5px;
+
+#img4, #img6, #img9, #img11, #img13, #img15 {
+    width: calc(40% - 2.5px);
+    margin: 0 0 5px 5px;
+    object-fit: cover;
 }
-#img5{
-    width: 39%;
-    margin: 0% 0% 0% 10%;
-    margin-bottom: 5px;
 
-} 
-#img6{
-    width: 39%;
-    margin: 0% 0% 0% 2%;
-    margin-bottom: 5px;
-
-}
-#img8{
-    width: 39%;
-    margin: 0% 0% 0% 10%;
-    margin-bottom: 5px;
-
-} 
-#img9{
-    width: 39%;
-    margin: 0% 0% 0% 2%;
-    margin-bottom: 5px;
-
-}
-#img10{
-    width: 39%;
-    margin: 0% 0% 0% 10%;
-    margin-bottom: 5px;
-
-} 
-#img11{
-    width: 39%;
-    margin: 0% 0% 0% 2%;
-    margin-bottom: 5px;
-
-}
-#img12{
-    width: 39%;
-    margin: 0% 0% 0% 10%;
-    margin-bottom: 5px;
-
-} 
-#img13{
-    width: 39%;
-    margin: 0% 0% 0% 2%;
-    margin-bottom: 5px;
-
-}
-#img14{
-    width: 39%;
-    margin: 0% 0% 0% 10%;
-    margin-bottom: 5px;
-
-} 
-#img15{
-    width: 39%;
-    margin: 0% 0% 0% 2%;
-    margin-bottom: 5px;
-}
-@media screen and (max-width: 768px){
-    .grid-item{
+@media screen and (max-width: 768px) {
+    .grid-item {
         width: 60%;
     }
-    #img3, #img4{
-        width: 49%;
-        margin: 0;
-        margin-bottom: 5px;
-    }
-    #img4{
-        padding-left: 2%;
-    }
-    #img5{
-        width: 49%;
-        margin: 0;
-        margin-bottom: 5px;
-    } 
-    #img6{
-        width: 49%;
-        margin: 0 0 0 2%;
-        margin-bottom: 5px;
-    }
-    .solo-photo{
+
+    .solo-photo {
         width: 100%;
     }
-    #img8, #img9, #img10, #img11, #img12, #img13, #img14, #img15{
-        width: 49%;
-        margin: 0;
-        margin-bottom: 5px;
+    #img3, #img5, #img8, #img10, #img12, #img14 {
+        width: calc(50% - 2.5px);
+        margin: 0 0 5px 0;
     }
-    #img9, #img11, #img13, #img15{
-        margin: 0 0 0 2%;
-        margin-bottom: 5px;
+
+    #img4, #img6, #img9, #img11, #img13, #img15 {
+        width: calc(50% - 2.5px);
+        margin: 0 0 5px 5px;
+        padding-left: 0; 
     }
 }
-@media screen and (max-width: 480px){
-    .grid-item{
+
+@media screen and (max-width: 480px) {
+    .grid-item {
         width: 60%;
     }
-    .solo-photo{
+
+    .solo-photo {
         width: 100%;
         height: auto;
     }
