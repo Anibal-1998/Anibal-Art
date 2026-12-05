@@ -6,11 +6,18 @@
     color: #adacac;
     font-family: roboto, sans-serif;
 }
+#google_translate_element,
+.skiptranslate,
+.goog-te-banner-frame {
+  display: none !important;
+}
+
 :root {
   --page-padding-x: 1.7rem; 
 }
 body{
-    background-color: whitesmoke;   
+    background-color: whitesmoke;  
+    top: 0px !important; 
 }
 .on-link-about{
     text-decoration: none !important;
@@ -52,10 +59,62 @@ body{
     font-family: inherit;
 }
 
-
+.filter-links li a:hover {
+    color: #000;
+}
+p a:hover {
+    color: #000;
+}
 .filter-links li a.active {
     color:#000;
-    border-bottom: 1px solid #000 !important;
+    border-bottom: 1px solid #000
+}
+
+/* 3. FOOTER (Conserva el naranja --onLink en el hover de los enlaces) */
+[data-theme="dark"] .footer {
+  border-top-color: #222222;
+  color: #666666;
+}
+
+[data-theme="dark"] .footer p > a,
+[data-theme="dark"] .footer a {
+  color: #888888;
+  transition: color 0.2s ease;
+}
+
+/* Hover específico del footer hacia la variable naranja */
+[data-theme="dark"] .footer p > a:hover,
+[data-theme="dark"] .footer a:hover {
+  color: var(--onLink) !important;
+}
+
+/* Clases de apoyo que utilicen el naranja */
+[data-theme="dark"] .on-link {
+  color: var(--onLink) !important;
+}
+[data-theme="dark"] .on-link-with-hover:hover {
+  color: var(--onLink) !important;
+}
+
+/* Inactivos */
+html[data-theme="dark"] .filter-links a,
+html[data-theme="dark"] .filter-links li a {
+    color: #888888 !important;
+}
+
+/* Hover */
+html[data-theme="dark"] .filter-links a:hover,
+html[data-theme="dark"] .filter-links li a:hover {
+    color: #ffffff !important;
+}
+
+/* Activo (cubre tanto si .active va en el <a> como si va en el <li>) */
+html[data-theme="dark"] .filter-links a.active,
+html[data-theme="dark"] .filter-links li.active a,
+html[data-theme="dark"] .filter-links li a.active,
+html[data-theme="dark"] .filter-links .active {
+    color: #ffffff !important;
+    border-bottom: 1px solid #ffffff !important;
 }
 
 

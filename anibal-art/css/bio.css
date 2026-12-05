@@ -13,7 +13,7 @@
     font-size: 14px;
     line-height: 1.3;
     align-items: start;
-    margin-bottom: 22rem;
+    margin-bottom: 14rem;
 }
 
 .bio > .about-column,
@@ -116,6 +116,55 @@
 .bio .download-links {
     margin-top: 10px;
     margin-bottom: 0;
+}
+
+/* ===================================================
+   TRANSICIÓN SUAVE DE COLOR
+   =================================================== */
+.bio,
+.bio h3,
+.bio p,
+.bio a,
+.bio li strong,
+.bio li span {
+    transition: color 0.25s ease;
+}
+
+/* ===================================================
+   REGLAS MODO OSCURO PARA ABOUT / BIO ([data-theme="dark"])
+   =================================================== */
+[data-theme="dark"] .bio {
+    color: #888888;
+}
+
+/* Títulos de sección (ABOUT, EXPERIENCE, CLIENTS, etc.) */
+[data-theme="dark"] .bio h3 {
+    color: #ffffff;
+}
+
+/* Párrafos descriptivos */
+[data-theme="dark"] .bio p {
+    color: #888888;
+}
+
+/* Nombres de empresas o roles principales (antes #222) */
+[data-theme="dark"] .bio li strong {
+    color: #ffffff;
+}
+
+/* Años, subtítulos y detalles en listas */
+[data-theme="dark"] .bio li span {
+    color: #777777;
+}
+
+/* Enlaces (descarga de CV, redes, etc.) */
+[data-theme="dark"] .bio a {
+    color: #888888;
+}
+
+/* Inversión del hover: pasa de negro a blanco puro */
+[data-theme="dark"] .bio a:hover {
+    color: #ffffff !important;
 }
 
 /* --- Tablets --- */

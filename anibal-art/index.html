@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1, minimum-scale=1">
     <meta name=keywords content="Anibal Rodriguez,graphic,design,creative">
    <link rel="icon" type="image/jpeg" href="./public/img/web-ico-logo.jpg" />
-    <link rel="stylesheet" href="./css/index.css">
-    <link rel="stylesheet" href="./css/works.css">
-    <link rel="stylesheet" href="./css/navbar.css">
-    <link rel="stylesheet" href="./css/footer.css">
+   <link rel="stylesheet" href="./css/works.css">
+   <link rel="stylesheet" href="./css/navbar.css">
+   <link rel="stylesheet" href="./css/footer.css">
+   <link rel="stylesheet" href="./css/index.css">
 
     <title>ANIBAL RODRIGUEZ</title>
 </head>
@@ -20,7 +20,21 @@
             <li><a href="#">PROJECTS</a></li>
             <li><a href="./pages/CADBG.html">CLUB</a></li>
             <li><a href="./pages/about.html">ABOUT</a></li>
-        </ul>
+
+            <li class="nav-theme">
+               <label class="theme-switch" for="theme-toggle">
+                  <input type="checkbox" id="theme-toggle" aria-label="Toggle theme">
+                  <span class="slider"></span>
+               </label>
+            </li>
+
+            <li class="nav-lang">
+               <select id="lang-select" aria-label="Language">
+                  <option value="en">ENG</option>
+                  <option value="ja">JPN</option>
+               </select>
+            </li>
+         </ul>
     </nav>
    <!-- <div class="filters">
       <ul class="filter-links">
@@ -354,5 +368,13 @@
     <script src="js/dontwastetime.js"></script>
     <script src="js/load.js"></script>
     <script src="js/filters.js"></script>
+    <script src="js/theme.js"></script>
+
+    <!-- Contenedor oculto de Google Translate -->
+    <div id="google_translate_element"></div>
+
+    <!-- Lógica de control y script oficial de Google -->
+    <script src="js/translation.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

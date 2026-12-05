@@ -1,0 +1,19 @@
+.anatomia-gallery {
+    padding: 0 155px;
+}
+
+.anatomia-gallery img {
+    width: 49%;
+    height: auto;
+}
+
+.anatomia-gallery img:last-child {
+    width: 98%;
+}
+
+@media screen and (max-width: 768px) {
+    .anatomia-gallery {
+        padding: 0 10px;
+        gap: 3px;
+    }
+}

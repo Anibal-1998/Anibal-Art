@@ -9,6 +9,7 @@
       <link rel="stylesheet" href="../css/modal.css">
     <link rel="stylesheet" href="../css/cadbg_shop.css">
     <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/anatomia_mirada.css">
     <title>ANIBAL RODRIGUEZ I CANELA</title>
 </head>
 <body>
@@ -17,8 +18,20 @@
             <li class='nav-brand'><a href="../index.html">ANIBAL RODRIGUEZ I CANELA</a></li>
             <li class='nav-brand-short'><a href="../index.html">ANIBAL</a></li>
             <li><a href="../index.html">PROJECTS</a></li>
-            <li><a href="./CADBG.html">CADBG</a></li>
+            <li><a href="./CADBG.html">CLUB</a></li>
             <li><a href="./about.html">ABOUT</a></li>
+            <li class="nav-theme">
+              <label class="theme-switch" for="theme-toggle">
+                <input type="checkbox" id="theme-toggle" aria-label="Toggle theme">
+                <span class="slider"></span>
+              </label>
+            </li>
+            <li class="nav-lang">
+              <select id="lang-select" aria-label="Language">
+                <option value="en">ENG</option>
+                <option value="ja">JPN</option>
+              </select>
+            </li>
         </ul>
     </nav>
 
@@ -28,7 +41,7 @@
     <p class="text">
       I conceived and developed the project from concept and visual identity to scanning, photography, writing, art direction and editorial design. The resulting publication catalogs each pair alongside the stories and images connected to it.
     </p>
-    <main>
+    <main class="flex-container anatomia-gallery">
         <img src="../public/img/anatomia_mirada/5.jpg" alt="header aristocrazy">
         <img src="../public/img/anatomia_mirada/1.jpg" alt="concept aristocrazy">
         <img src="../public/img/anatomia_mirada/2.jpg" alt="logo aristocrazy">
@@ -65,5 +78,9 @@
     <script src="../js/navbar.js"></script>
   <script src="../js/carousel.js"></script>
 
+  <div id="google_translate_element"></div>
+  <script src="../js/theme.js"></script>
+  <script src="../js/translation.js"></script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

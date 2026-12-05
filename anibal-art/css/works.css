@@ -61,6 +61,9 @@
   color: black;
   border-bottom: 1px solid #000 !important;
 }
+[data-theme="dark"] .galleryelement > p > a.active {
+    color: whitesmoke !important;
+}
 
 @media screen and (max-width: 768px){
     .gallery{
